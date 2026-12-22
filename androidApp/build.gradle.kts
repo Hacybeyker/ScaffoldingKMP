@@ -23,7 +23,12 @@ dependencies {
 
 android {
     namespace = "com.hacybeyker.scaffoldingkmp"
-    compileSdk = libs.versions.android.compileSdk.get().toInt()
+    compileSdk {
+        version =
+            release(libs.versions.android.compileSdk.get().toInt()) {
+                minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
+            }
+    }
 
     defaultConfig {
         applicationId = "com.hacybeyker.scaffoldingkmp"
@@ -45,6 +50,11 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
+    }
+    testOptions {
+        unitTests {
+            isIncludeAndroidResources = true
+        }
     }
     lint {
         abortOnError = true
