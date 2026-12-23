@@ -43,7 +43,7 @@ jobs:
           java-version: 21
 
       - name: Set up Gradle (con cache)
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
         with:
           # Build Scan solo en repos públicos: los scans van a la instancia pública de Gradle y no
           # heredan la privacidad del repo, así que un proyecto privado creado desde el template no publica.
@@ -81,7 +81,7 @@ jobs:
           java-version: 21
 
       - name: Set up Gradle (con cache)
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
         with:
           build-scan-publish: ${{ !github.event.repository.private }}
           build-scan-terms-of-use-url: "https://gradle.com/help/legal-terms-of-use"
@@ -123,7 +123,7 @@ jobs:
           java-version: 21
 
       - name: Set up Gradle (con cache)
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
         with:
           build-scan-publish: ${{ !github.event.repository.private }}
           build-scan-terms-of-use-url: "https://gradle.com/help/legal-terms-of-use"
